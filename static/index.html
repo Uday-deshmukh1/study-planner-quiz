@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="Turn study topics into a schedule and a personal multiple-choice question bank."
+    />
+    <title>Study Planner & Quiz</title>
+    <link rel="stylesheet" href="/style.css" />
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <strong>LOCAL TOOLS / 04</strong><span>Free · No account needed</span>
+      </nav>
+      <h1>Plan a session. Test what stayed.</h1>
+      <p>
+        Turn study topics into a schedule and a personal multiple-choice
+        question bank.
+      </p>
+    </header>
+    <main>
+      <h2>Study Planner & Quiz</h2>
+      <div id="notice" role="status" aria-live="polite"></div>
+      <div id="stats" class="stats"></div>
+      <div class="grid">
+        <div>
+          <section class="panel">
+            <h2>Plan a session</h2>
+            <form id="session-form">
+              <label for="topic">Topic</label
+              ><input id="topic" name="topic" type="text" required /><label
+                for="scheduled"
+                >Study date</label
+              ><input
+                id="scheduled"
+                name="scheduled"
+                type="date"
+                required
+              /><label for="minutes">Minutes</label
+              ><input
+                id="minutes"
+                name="minutes"
+                type="number"
+                min="5"
+                max="480"
+                value="30"
+                required
+              /><button type="submit">Schedule</button>
+            </form>
+          </section>
+          <section class="panel">
+            <h2>Build your question bank</h2>
+            <form id="question-form">
+              <label for="subject">Subject</label
+              ><input id="subject" name="subject" type="text" required /><label
+                for="prompt"
+                >Question</label
+              ><textarea id="prompt" name="prompt" required></textarea
+              ><label for="a">Option A</label
+              ><input id="a" name="a" type="text" required /><label for="b"
+                >Option B</label
+              ><input id="b" name="b" type="text" required /><label for="c"
+                >Option C</label
+              ><input id="c" name="c" type="text" required /><label for="d"
+                >Option D</label
+              ><input id="d" name="d" type="text" required /><label
+                for="correct"
+                >Correct answer</label
+              ><select id="correct" name="correct">
+                <option>A</option>
+                <option>B</option>
+                <option>C</option>
+                <option>D</option></select
+              ><button type="submit">Add question</button>
+            </form>
+          </section>
+        </div>
+        <div>
+          <section class="panel">
+            <h2>Study schedule</h2>
+            <div id="list"></div>
+          </section>
+          <section class="panel">
+            <h2>Practice recall</h2>
+            <label for="subject-filter">Subject</label
+            ><select id="subject-filter">
+              <option>All</option></select
+            ><button id="practice">Choose a question</button>
+            <div id="quiz"></div>
+            <p id="feedback" aria-live="polite"></p>
+          </section>
+          <section class="panel">
+            <h2>Recent attempts</h2>
+            <div id="history"></div>
+          </section>
+        </div>
+      </div>
+      <footer>
+        Runs on your computer. No API keys, subscriptions or remote assets.
+      </footer>
+    </main>
+  </body>
+</html>
