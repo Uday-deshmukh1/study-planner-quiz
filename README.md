@@ -107,7 +107,7 @@ Demonstrate the main workflow, show one failure case, walk through a test, and e
 
 Questions are created manually. No AI generation, notifications or spaced-repetition algorithm. This personal practice tool is not a secure examination platform. Questions and sessions cannot yet be edited or deleted.
 
-This is a personal, local application. It has no cloud synchronization, accounts, telemetry or paid integrations. Source code deliberately has no explanatory comments; design explanations live in this README.
+This is a personal, local application. It has no cloud synchronization, accounts, telemetry or paid integrations.
 
 ## Troubleshooting
 
@@ -116,6 +116,10 @@ This is a personal, local application. It has no cloud synchronization, accounts
 - Save asks you to refresh: the server restarted; reload to get the new token.
 - Storage unavailable: check disk space and write access to the data folder.
 - Python missing: install Python 3.11+ and restart your terminal.
+
+## Review exercise
+
+Create one study session and one four-option question. Submit an incorrect answer and then a correct answer, inspect attempt history, and refresh. Explain the distinction between stored attempts and metrics calculated from those attempts.
 
 ## Possible next steps
 
